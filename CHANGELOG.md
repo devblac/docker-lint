@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [0.1.2] - 2026-11-28
+## [0.1.2] - 2026-11-29
 
 ### Added
 - Major and minor version tags for the GitHub Action: `@v0` and `@v0.1` follow
