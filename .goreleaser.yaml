@@ -4,7 +4,7 @@
 #   goreleaser check
 #   goreleaser release --snapshot --clean
 #
-# Releases are cut by pushing a vX.Y.Z tag; see "Releasing" in CONTRIBUTING.md.
+# Releases are cut by pushing a vX.Y.Z tag; see "Releasing" in docs/maintaining.md.
 version: 2
 
 project_name: docker-lint
